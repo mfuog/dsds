@@ -1,0 +1,31 @@
+{
+  "name": "ai-software-engineer",
+  "version": "1.0.0",
+  "description": "AI Software Engineer Agent - Similar to Devin and OpenHands",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "software-engineer",
+    "devin",
+    "openhands",
+    "automation",
+    "coding"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.2.4",
+    "@langchain/openai": "^1.5.5",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "openai": "^6.49.0",
+    "puppeteer": "^24.43.1"
+  }
+}
